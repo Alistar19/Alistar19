@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="44" viewBox="0 0 600 44">
+  <style>text{font-family:'Fira Code',Consolas,'Courier New',monospace;font-size:22px;fill:#58A6FF;font-weight:600}</style>
+  <defs>
+    <clipPath id="c0"><rect x="0" y="0" height="44" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" keyTimes="0;0.125;0.2667;0.3167;1" values="0;600;600;0;0"/></rect></clipPath>
+    <clipPath id="c1"><rect x="0" y="0" height="44" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" keyTimes="0;0.3333;0.4583;0.6;0.65;1" values="0;0;600;600;0;0"/></rect></clipPath>
+    <clipPath id="c2"><rect x="0" y="0" height="44" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" keyTimes="0;0.6667;0.7917;0.9333;0.9833;1" values="0;0;600;600;0;0"/></rect></clipPath>
+  </defs>
+  <text x="10" y="30" clip-path="url(#c0)">&gt; IT system specialist from Finland</text>
+  <text x="10" y="30" clip-path="url(#c1)">&gt; Roblox game dev (Luau)</text>
+  <text x="10" y="30" clip-path="url(#c2)">&gt; Blender 3D artist</text>
+</svg>
