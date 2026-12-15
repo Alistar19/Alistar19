@@ -15,10 +15,5 @@ Luau · Roblox Studio · Blender · Python · C++ · Windows/IT infrastructure
 <p align="center">
   <img src="blender/sword-front.jpg" alt="Rune Sword – front view" width="100%">
 </p>
-<p align="center">
-  <img src="blender/sword-angle.jpg" alt="Rune Sword – angled view" width="49%">
-  <img src="blender/sword-hilt.jpg" alt="Rune Sword – hilt close-up" width="49%">
-</p>
-
 ### 📫 Contact
 Find me here on GitHub 🙂
