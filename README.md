@@ -15,5 +15,11 @@ Luau · Roblox Studio · Blender · Python · C++ · Windows/IT infrastructure
 <p align="center">
   <img src="blender/sword-front.jpg" alt="Rune Sword – front view" width="100%">
 </p>
+
+**Celestial Sword** – a blue steel blade with constellation engravings, a sapphire gem, a winged crossguard and a star pommel. Modeled, textured and rendered in Blender.
+
+<p align="center">
+  <img src="blender/celestial-sword.jpg" alt="Celestial Sword – hero render" width="45%">
+</p>
 ### 📫 Contact
 Find me here on GitHub 🙂
